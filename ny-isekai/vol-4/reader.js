@@ -10,10 +10,10 @@
   function track(name, page, extra = {}) {
     try {
       window.gtag('event', name, {
-        work_id: 'ny-isekai-vol-3',
+        work_id: 'ny-isekai-vol-4',
         work_title: 'ニューヨークは異世界だった',
         route_id: 'common',
-        content_revision: 'v0.2',
+        content_revision: 'v0.1',
         chapter_id: page.dataset.chapter,
         chapter_title: page.dataset.chapterTitle,
         page_number: pages.indexOf(page) + 1,
