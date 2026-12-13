@@ -10,6 +10,7 @@ SyncWorld作品のWeb試読版を公開する静的サイトです。リポジ�
 | ペラギアンの遺産 | Ver. 2.1。序章と九日間の24場面。写真、目次、前後リンク・本文タップ、ハッシュURLによる場面移動 | <https://games.syncworld.net/pelagian-legacy/> |
 | ニューヨークは異世界だった 第1巻 | Web試読版 v1.5a。全7話と巻末おまけ、前後のチュートリアルを収録。見出し単位の54ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-1/> |
 | ニューヨークは異世界だった 第2巻 | Web試読版 v0.7。巻頭チュートリアル、全7話、巻末おまけを収録。全43ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-2/> |
+| ニューヨークは異世界だった 第6巻 | Web試読版 v0.1。全6話と前後のチュートリアル。全39ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-6/> |
 
 VXCの個別URLは `the-voynich-xcrossings/` 以下の `rana/`、`misha/`、`mio/`、`ritsu/`。澪エンド後に律の後日譚が続きます。操作の詳細は[作品README](the-voynich-xcrossings/README.md)も参照してください。作品一覧にもペラギアンの旧版表記（1.2）が残っていますが、作品ページは2.1です。
 
