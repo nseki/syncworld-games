@@ -8,8 +8,8 @@ SyncWorld作品のWeb試読版を公開する静的サイトです。リポジ�
 | --- | --- | --- |
 | The Voynich XCrossings（VXC） | 第6稿。共通部とラーナ・ミーシャ・澪・律の5リーダー。目次、文字サイズ・ページ長・明暗設定、読書位置保存、人物一覧 | <https://games.syncworld.net/the-voynich-xcrossings/> |
 | ペラギアンの遺産 | Ver. 2.1。序章と九日間の24場面。写真、目次、前後リンク・本文タップ、ハッシュURLによる場面移動 | <https://games.syncworld.net/pelagian-legacy/> |
-| ニューヨークは異世界だった 第1巻 | Web試読版 v1.8。全55ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-1/> |
-| ニューヨークは異世界だった 第2巻 | Web試読版 v0.9。全44ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-2/> |
+| ニューヨークは異世界だった 第1巻 | Web本文の公開を一時停止中 | <https://games.syncworld.net/ny-isekai/vol-1/> |
+| ニューヨークは異世界だった 第2巻 | Web本文の公開を一時停止中 | <https://games.syncworld.net/ny-isekai/vol-2/> |
 | ニューヨークは異世界だった 第3巻 | Web試読版 v0.3。全51ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-3/> |
 | ニューヨークは異世界だった 第4巻 | Web試読版 v0.4。全44ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-4/> |
 | ニューヨークは異世界だった 第5巻 | Web試読版 v0.6。全47ページ、目次・前後移動・本文タップ、GA4読書イベント | <https://games.syncworld.net/ny-isekai/vol-5/> |

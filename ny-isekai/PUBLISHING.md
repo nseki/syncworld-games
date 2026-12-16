@@ -1,8 +1,12 @@
 # 『ニューヨークは異世界だった』GitHub Pages 公開手順
 
+## 現在の公開状況
+
+第1・2巻のWeb本文は一時公開停止中です。既存URLは告知ページとして維持しています。第1・2巻を再公開する際は、事前に著者の承認を確認してください。
+
 ## 正本と公開先
 
-- **原稿の正本**：private repository `nseki/stories` の `ny-essays/books/volume-01/` および `ny-essays/books/volume-02/editions/`。現在の公開版は第1巻 `ny-essays/books/volume-01/editions/v1.5a.md`（全54ページ）と第2巻 `ny-essays/books/volume-02/editions/v0.7.md`（全43ページ）。同じMarkdownが各巻のEPUBの制作元。掲載順比較版 `v0.3meta.md`、`v0.3gemini.md`、`v0.3claude.md` は公開原稿とは区別する。
+- **原稿の正本**：private repository `nseki/stories` の `ny-essays/books/volume-01/` および `ny-essays/books/volume-02/editions/`。この手順の作成時点の公開版は第1巻 `ny-essays/books/volume-01/editions/v1.5a.md`（全54ページ）と第2巻 `ny-essays/books/volume-02/editions/v0.7.md`（全43ページ）。同じMarkdownが各巻のEPUBの制作元。掲載順比較版 `v0.3meta.md`、`v0.3gemini.md`、`v0.3claude.md` は公開原稿とは区別する。
 - **公開先**：`nseki/syncworld-games` の GitHub Pages、`https://games.syncworld.net/ny-isekai/`。
 - `ny-isekai/index.html`：巻一覧。各巻の読者向けURLは `ny-isekai/vol-1/` と `ny-isekai/vol-2/`。今後は `vol-3/` のように増やす。
 - 各巻の `index.html` と `reader.js` は同じディレクトリに置く。既存の `ny-isekai/reader.js` は移行時の元ファイルとして保持。
